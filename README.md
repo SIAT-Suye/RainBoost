@@ -22,12 +22,14 @@ $$
 
 and uses the clipped regularized Newton target
 
-$$
-r_i^{(t)}=
-\operatorname{Clip}\!\left(
--\frac{g_i^{(t)}}{h_i^{(t)}+\lambda},-\Delta,\Delta
+```math
+r_i^{(t)}
+=
+\mathrm{clip}\left(
+-\frac{g_i^{(t)}}{h_i^{(t)}+\lambda},
+-\Delta,\Delta
 \right).
-$$
+```
 
 AGGR scores each normalized feature by its absolute gradient alignment,
 converts the scores into positive sampling rates, and uses an exponential race
